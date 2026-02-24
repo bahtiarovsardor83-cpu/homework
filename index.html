@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Конвертер валют</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Конвертер денег</h2>
+
+    <input type="number" id="amount" placeholder="Введите сумму" value="1">
+
+
+    <select id="from">
+    <option value="USD">USD</option>
+    <option value="EUR">EUR</option>
+    <option value="RUB">RUB</option>
+    <option value="UZS">UZS</option>
+    <option value="KZT">KZT</option>
+</select>
+
+<select id="to">
+    <option value="USD">USD</option>
+    <option value="EUR">EUR</option>
+    <option value="RUB">RUB</option>
+    <option value="UZS">UZS</option>
+    <option value="KZT">KZT</option>
+</select>
+
+    <button onclick="convertCurrency()">Конвертировать</button>
+
+    <h3 id="result"></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
